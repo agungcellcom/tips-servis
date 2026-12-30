@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t">
+  <title id="t">Ilustrasi meja servis AGUNG CELLCOM</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16324a"/>
+      <stop offset="1" stop-color="#0b1c2c"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect x="80" y="340" width="800" height="90" rx="16" fill="#b87432"/>
+  <rect x="150" y="170" width="280" height="180" rx="16" fill="#d9e2ea"/>
+  <rect x="168" y="188" width="244" height="136" rx="8" fill="#0f3d48"/>
+  <rect x="190" y="214" width="120" height="12" rx="6" fill="#7fe0d4"/>
+  <rect x="130" y="346" width="320" height="18" rx="8" fill="#c5d0d8"/>
+  <rect x="500" y="200" width="260" height="150" rx="18" fill="#eef3f6"/>
+  <rect x="524" y="224" width="212" height="32" rx="8" fill="#173044"/>
+  <circle cx="548" cy="240" r="7" fill="#f0b429"/>
+  <circle cx="570" cy="240" r="7" fill="#3ecfbf"/>
+  <rect x="540" y="274" width="160" height="50" rx="8" fill="#f7f1e6"/>
+  <text x="480" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#f4efe6">AGUNG CELLCOM · Batu Bara</text>
+</svg>

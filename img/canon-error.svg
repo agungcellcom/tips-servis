@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t">
+  <title id="t">Ilustrasi printer dengan kode error di layar</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b3348"/>
+      <stop offset="1" stop-color="#101f2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="140" cy="100" r="90" fill="#24485e" opacity=".6"/>
+  <rect x="168" y="150" width="400" height="270" rx="26" fill="#eef3f6"/>
+  <rect x="198" y="186" width="340" height="70" rx="14" fill="#173044"/>
+  <text x="368" y="232" text-anchor="middle" font-family="ui-monospace, monospace" font-size="36" font-weight="700" fill="#f0b429">5100</text>
+  <rect x="198" y="278" width="210" height="96" rx="10" fill="#f7f1e6"/>
+  <rect x="218" y="300" width="140" height="10" rx="5" fill="#cbb89a"/>
+  <rect x="218" y="322" width="168" height="10" rx="5" fill="#d9ccb6"/>
+  <rect x="430" y="278" width="108" height="96" rx="12" fill="#d5dee6"/>
+  <circle cx="484" cy="326" r="22" fill="#ef6b4a"/>
+  <rect x="478" y="312" width="12" height="20" rx="3" fill="#fff"/>
+  <circle cx="484" cy="340" r="3" fill="#fff"/>
+  <rect x="248" y="118" width="240" height="40" rx="10" fill="#d7e0e7"/>
+  <!-- laptop showing code -->
+  <rect x="600" y="188" width="230" height="150" rx="14" fill="#d9e2ea"/>
+  <rect x="614" y="202" width="202" height="112" rx="8" fill="#0f3d48"/>
+  <text x="715" y="268" text-anchor="middle" font-family="ui-monospace, monospace" font-size="34" fill="#7fe0d4">5B00</text>
+  <rect x="586" y="334" width="258" height="16" rx="8" fill="#c5d0d8"/>
+  <text x="480" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f4efe6">Kode error printer</text>
+</svg>

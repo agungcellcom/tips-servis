@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t">
+  <title id="t">Ilustrasi laptop yang terasa lambat</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a3a4e"/>
+      <stop offset="1" stop-color="#102433"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="150" cy="400" r="110" fill="#21485c" opacity=".55"/>
+  <rect x="210" y="120" width="540" height="310" rx="22" fill="#d5dee6"/>
+  <rect x="234" y="144" width="492" height="246" rx="10" fill="#123844"/>
+  <rect x="262" y="176" width="280" height="16" rx="8" fill="#2a5564"/>
+  <rect x="262" y="176" width="250" height="16" rx="8" fill="#ef6b4a"/>
+  <rect x="262" y="214" width="280" height="16" rx="8" fill="#2a5564"/>
+  <rect x="262" y="214" width="230" height="16" rx="8" fill="#f0b429"/>
+  <rect x="262" y="252" width="280" height="16" rx="8" fill="#2a5564"/>
+  <rect x="262" y="252" width="268" height="16" rx="8" fill="#3ecfbf"/>
+  <circle cx="640" cy="250" r="46" fill="none" stroke="#7fe0d4" stroke-width="8" stroke-dasharray="40 18"/>
+  <text x="640" y="258" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" fill="#f4efe6">99%</text>
+  <rect x="180" y="426" width="600" height="26" rx="12" fill="#c5d0d8"/>
+  <text x="480" y="78" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f4efe6">Laptop terasa lemot</text>
+</svg>
